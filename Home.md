@@ -9,3 +9,12 @@ From here, you still have to add content modules.
 cd /media/RACHEL/rachel
 
 sudo git clone https://github.com/rachelproject/contentshell.git
+
+sudo mv contentshell/* ./
+
+sudo mkdir rachel/modules
+
+./en_all.sh
+
+ sudo chmod 775 ./en_all.sh
+
