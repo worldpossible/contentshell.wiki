@@ -8,4 +8,4 @@ From here, you still have to add content modules.
 
 cd /media/RACHEL/rachel
 
-git clone 
+sudo git clone https://github.com/rachelproject/contentshell.git
