@@ -4,7 +4,7 @@ Content is arranged based on the numerical value assigned to that module within 
 
 ## Subcategories of content
 
-### Positions 000 - 009 are for GENERAL REFERENCE MATERIAL
+Positions 000 - 009 are for GENERAL REFERENCE MATERIAL
 * 001 - Wikipedia 
 * 001 - Wikipedia for Schools 
 
