@@ -1,20 +1,21 @@
-Welcome to the contentshell wiki!
+# Organizing Content
 
-After going through these steps, you will have an up and running RACHEL homepage, with NO modules inside it.
+Content is arranged based on the numerical value assigned to that module within the module's index.htmlf file.
 
-This will install our PHP based search tool, rsphider, art, CSS, and directory index tool _h5ai.
+## Subcategories of content
 
-From here, you still have to add content modules.
+Positions 000 - 009 are for GENERAL REFERENCE MATERIAL
+eg. Wikipedia, Wikipedia for Schools
 
-cd /media/RACHEL/rachel
+Positions 010 - 029 are for EDUCATIONAL LEARNING MATERIAlS
+eg. Khan Academy, ck12, MathExpression, OLPC Educational Packages, PhET, Understanding Algebra, UNESCO IICBA
 
-sudo git clone https://github.com/rachelproject/contentshell.git
+Positions 030 - 049 are for HEALTH MATERIALS
+eg. Hesperian Health Guides, Khan Academy Health & Medicine, MedlinePlus Medical Encyclopedia
 
-sudo mv contentshell/* ./
+Positions 050 - 069 are for VOCATIONAL SKILL DEVELOPMENT
+eg. GCFLearnFree.org, MITScratch, PowerTyping, Infonet - Biovision, Practical Action, Music Theory,
 
-sudo mkdir rachel/modules
-
-./en_all.sh
-
- sudo chmod 775 ./en_all.sh
+Positions 070 - 079 are for ENTERTAINMENT
+eg. TED Talks, Radiolab
 
