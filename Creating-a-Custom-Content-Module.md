@@ -24,14 +24,14 @@ Index.htmlf files are the core of RACHEL organization.  An index.htmlf file tell
 ```<div class="indexmodule">```
 
 	
-```<!-- ONLY change the text LEARN_TO_READ line below.  You will need to change LEARN_TO_READ three times.  The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->```
+```<!-- ONLY change the text LEARN_TO_READ line below.  You will need to change LEARN_TO_READ two times.  The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->```
     
-```<a href="<?php echo $dir ?>/LEARN_TO_READ"> <img src="<?php echo $dir ?>/LEARN_TO_READ.PNG" alt="LEARN_TO_READ"> </a>```
+```<a href="<?php echo $dir ?>/"> <img src="<?php echo $dir ?>/LEARN_TO_READ.PNG" alt="LEARN_TO_READ"> </a>```
 
 
-```<!-- Change LEARN_TO_READ to the same folder as above, and replace the text beginning with "Put.." and ending with "..content" The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->```
+```<!-- Replace the text beginning with "Put.." and ending with "..content" The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->```
 
-```<h2><a href="<?php echo $dir ?>/LEARN_TO_READ">Put a title here that identifies your content</a></h2>```
+```<h2><a href="<?php echo $dir ?>/">Put a title here that identifies your content</a></h2>```
 
 
 ```<!-- Replace the text beginning with "Put.." and ending with "..content" The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->```
