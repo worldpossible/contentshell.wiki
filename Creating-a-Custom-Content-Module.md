@@ -40,6 +40,10 @@ Index.htmlf files are the core of RACHEL organization.  An index.htmlf file tell
 </div>
 ```
 
+This is what my page looks like in notepad
+
+![demo2](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo2.png)
+
 **3. A small picture to identify the content**
 
 
