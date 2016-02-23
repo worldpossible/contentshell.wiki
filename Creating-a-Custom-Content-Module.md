@@ -75,3 +75,4 @@ There are dozens of ways to get your content folder LEARN_TO_READ into the Web R
 
 I have loaded our module LEARN_TO_READ into a RACHEL Deployment.  This is now what viewers of RACHEL see:
 
+![uploaded module](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo5.PNG)
