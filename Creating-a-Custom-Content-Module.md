@@ -1,6 +1,6 @@
 # Collect content in compatible file formats
 
-Each RACHEL module can essentially be thought as 1) a copy of as website **or** 2) a collection of PDFs, movies, pictures, textbooks, etc.
+Each RACHEL module can essentially be thought as 1) a collection of PDFs, movies, pictures, textbooks, etc. **or** 2) a copy of a website 
 
 # Bare necessities
 
@@ -8,18 +8,20 @@ To add a set of content to RACHEL, you need 2 basic pieces:
 
 **1.Content.**
 
-RACHEL systems are fairly flexible in the content you can load on them.  For basic content, you can survive with just loading your PDFs, movies, pictures, and other content directly into a folder within the web root folder.  For this example, I am going to create a RACHEL _module_ (we call them _modules_) with 5 videos and a student assessment PDF.  Here they are on my Windows Computer:
+Content is usually PDFs, pictures, or videos that you have collected.  As an example, I am going to create a RACHEL _module_ (we call them _modules_) with 5 videos and a student assessment PDF.  Here they are on my Windows Computer:
 
 [List of Files in LEARN_TO_READ](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo1.PNG)
 
+Now, to make this folder accessible on my RACHEL system, I'm also going to need:
 
 **2. An index.htmlf file.**  
 
-The main RACHEL page with the collection of modules searches for an index.htmlf file.  If you've never created one before, you are best off copying one from an existing content module and editing the text inside it to point to your content.  This requires editing both the text so it makes sense for your module, the image file that should show up to the left of your module, and the links (also known as href="_) in an existing htmlf file.
+Index.htmlf files are the core of RACHEL organization.  An index.htmlf file tells the RACHEL homepage "hey, there is content here."  To create an index.htmlf file, you can open up Microsoft Notepad or Word and paste the following in:
 
-**1.Content.**
+**3. A small picture to identify the content**
 
-RACHEL systems are fairly flexible in the content you can load on them.  For basic content, you can survive with just loading your PDFs, movies, pictures, and other content directly into a folder within the web root folder.
+
+# Place the Content in your RACHEL Deployment Web Root
 
 **what's a web root folder?**
 
