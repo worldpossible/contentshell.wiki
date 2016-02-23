@@ -64,7 +64,14 @@ A small picture really classes up your module.  The picture should be in file fo
 A web root folder is the area all content is stored.  
 
 On the raspberry pi, this is in /var/www/modules
+
 On the intel CAP, this is /media/RACHEL/rachel/modules
+
 On the USB, this is in /var/www/modules
 
-For more information on Step 3, please visit the individual Github's for the hardware you plan on deploying
+There are dozens of ways to get your content folder LEARN_TO_READ into the Web Root of your piece of hardware (including but not limited to FTP, SSH, RSYNC, Copy and Paste).  For more information on Step 3, please visit the individual Github's for the hardware you plan on deploying.  
+
+## Enjoy your content
+
+I have loaded our module LEARN_TO_READ into a RACHEL Deployment.  This is now what viewers of RACHEL see:
+
