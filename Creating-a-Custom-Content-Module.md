@@ -1,10 +1,12 @@
-# Collect content in compatible file formats
+# BASIC
+
+## Collect content in compatible file formats
 
 Each RACHEL module can essentially be thought as 1) a collection of PDFs, movies, pictures, textbooks, etc. **or** 2) a copy of a website 
 
-# Bare necessities
+## Bare necessities
 
-To add a set of content to RACHEL, you need 2 basic pieces:
+To add a set of content to RACHEL, you need 3 basic pieces:
 
 **1.Content.**
 
@@ -51,8 +53,9 @@ Now, you must SAVE AS index.htmlf in your file folder LEARN_TO_READ (or whatever
 
 **3. A small picture to identify the content**
 
+A small picture really classes up your module.  The picture should be in file format .PNG (all caps) and be titled the same name as your folder (e.g. LEARN_TO_READ.PNG).  The picture should be approximately 150 x 150 pixels small.  You can search for a picture on google images.  Add LEARN_TO_READ.PNG to the same folder.
 
-# Place the Content in your RACHEL Deployment Web Root
+#3 Place the folder LEARN_TO_READ in your RACHEL Deployment Web Root
 
 **what's a web root folder?**
 
@@ -62,9 +65,4 @@ On the raspberry pi, this is in /var/www/modules
 On the intel CAP, this is /media/RACHEL/rachel/modules
 On the USB, this is in /var/www/modules
 
-**what?**
-OK, here's the idea.  Create a folder on your desktop and title it whatever you want.  Include in that folder all of the content you want to be loaded on your RACHEL.  For the sake of this demonstration, I am going to call this folder LEARN_TO_READ.  Within LEARN_TO_READ let's just assume I have 11 PDF files, 2 videos, and 6 pictures.
-
-Now, what else do I need?  I need an index.htmlf file.  You can create one by opening Microsoft notepad.
-
-I need to get folder LEARN_TO_READ into the "web root folder" we just talked about above.  For a Windows computer and a Windows USB stick, just drag LEARN_TO_READ into the folder found at var -> www -> modules.  
+For more information on Step 3, please visit the individual Github's for the hardware you plan on deploying
