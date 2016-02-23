@@ -28,6 +28,7 @@ Index.htmlf files are the core of RACHEL organization.  An index.htmlf file tell
 
 
 ```<!-- Change LEARN_TO_READ to the same folder as above, and replace the text beginning with "Put.." and ending with "..content" The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->```
+
 ```<h2><a href="<?php echo $dir ?>/LEARN_TO_READ">Put a title here that identifies your content</a></h2>```
 
 
@@ -35,6 +36,7 @@ Index.htmlf files are the core of RACHEL organization.  An index.htmlf file tell
    
 ```<p>Put a long description here that tells users about the content</p>```
 	
+```   </br>```
 </div>
 ```
 
