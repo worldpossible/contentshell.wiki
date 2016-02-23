@@ -4,7 +4,7 @@
 
 Each RACHEL module can essentially be thought as 1) a collection of PDFs, movies, pictures, textbooks, etc. **or** 2) a copy of a website 
 
-## Bare necessities
+## Prepare the content set
 
 To add a set of content to RACHEL, you need 3 basic pieces:
 
@@ -55,7 +55,9 @@ Now, you must SAVE AS index.htmlf in your file folder LEARN_TO_READ (or whatever
 
 A small picture really classes up your module.  The picture should be in file format .PNG (all caps) and be titled the same name as your folder (e.g. LEARN_TO_READ.PNG).  The picture should be approximately 150 x 150 pixels small.  You can search for a picture on google images.  Add LEARN_TO_READ.PNG to the same folder.
 
-#3 Place the folder LEARN_TO_READ in your RACHEL Deployment Web Root
+![Placing Icon in Folder](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo4.PNG)
+
+## Load the content folder LEARN_TO_READ into your devices "Web root"
 
 **what's a web root folder?**
 
