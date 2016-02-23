@@ -10,7 +10,7 @@ To add a set of content to RACHEL, you need 2 basic pieces:
 
 Content is usually PDFs, pictures, or videos that you have collected.  As an example, I am going to create a RACHEL _module_ (we call them _modules_) with 5 videos and a student assessment PDF.  Here they are on my Windows Computer:
 
-[List of Files in LEARN_TO_READ](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo1.PNG)
+![List of Files in LEARN_TO_READ](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo1.PNG)
 
 Now, to make this folder accessible on my RACHEL system, I'm also going to need:
 
