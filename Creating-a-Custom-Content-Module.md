@@ -84,3 +84,7 @@ Clicking on the blue title, or the picture of the book, takes me to a list of th
 ## Help
 
 If you're not seeing your content, it probably has to do with security permissions.  Security permissions for your Web Root and modules must be very open.  In linux, this means 0777.  You can google search setting folder security permissions to 0777 on XX device and get good help.
+
+## Give Back
+
+If you are creating a module, chances are someone else wants it.  We hope to have libraries specific to countries and regions.  Please e-mail us and let us know if you are creating a module we can share with other.  info@racheloffline.org.  We're a small team and enjoy hearing your stories.
