@@ -44,6 +44,11 @@ This is what my page looks like in notepad
 
 ![demo2](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo2.png)
 
+Now, you must SAVE AS index.htmlf in your file folder LEARN_TO_READ (or whatever your folder is called.  you must save it as index.htmlf):
+
+![index.htmlf saving](https://raw.githubusercontent.com/rachelproject/contentshell/5c198beb7d6747821daf830d70fdf64eccff8863/demo3.PNG)
+
+
 **3. A small picture to identify the content**
 
 
