@@ -76,3 +76,11 @@ There are dozens of ways to get your content folder LEARN_TO_READ into the Web R
 I have loaded our module LEARN_TO_READ into a RACHEL Deployment.  This is now what viewers of RACHEL see:
 
 ![uploaded module](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo5.PNG)
+
+Clicking on the blue title, or the picture of the book, takes me to a list of the content.  This list appears differently on different hardware.  Yours may look slightly different.
+
+![demo6](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo6.PNG)
+
+## Help
+
+If you're not seeing your content, it probably has to do with security permissions.  Security permissions for your Web Root and modules must be very open.  In linux, this means 0777.  You can google search setting folder security permissions to 0777 on XX device and get good help.
