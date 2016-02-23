@@ -1,4 +1,4 @@
-# Collect content in compatible file formats
+``# Collect content in compatible file formats
 
 Each RACHEL module can essentially be thought as 1) a collection of PDFs, movies, pictures, textbooks, etc. **or** 2) a copy of a website 
 
@@ -17,31 +17,30 @@ Now, to make this folder accessible on my RACHEL system, I'm also going to need:
 **2. An index.htmlf file.**  
 
 Index.htmlf files are the core of RACHEL organization.  An index.htmlf file tells the RACHEL homepage "hey, there is content here."  To create an index.htmlf file, you can open up Microsoft Notepad or Word and paste the following in:
->  <div class="indexmodule">
+`<div class="indexmodule">
 
-> 	
-> 	<!-- ONLY change the text LEARN_TO_READ line below.  You will need to change LEARN_TO_READ three times.  The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->
->     
-> 		<a href="<?php echo $dir ?>/LEARN_TO_READ"> <img src="<?php echo $dir ?>/LEARN_TO_READ.PNG" alt="LEARN_TO_READ"> </a>
+	
+	<!-- ONLY change the text LEARN_TO_READ line below.  You will need to change LEARN_TO_READ three times.  The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->
+    
+		<a href="<?php echo $dir ?>/LEARN_TO_READ"> <img src="<?php echo $dir ?>/LEARN_TO_READ.PNG" alt="LEARN_TO_READ"> </a>
 
->     
+    
 
-> 	<!-- Change LEARN_TO_READ to the same folder as above, and replace the text beginning with "Put.." and ending with "..content" The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE.
->  -->	
-> 		<h2><a href="<?php echo $dir ?>/LEARN_TO_READ">Put a title here that identifies your content</a></h2>
+	<!-- Change LEARN_TO_READ to the same folder as above, and replace the text beginning with "Put.." and ending with "..content" The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE.
+ -->
+		<h2><a href="<?php echo $dir ?>/LEARN_TO_READ">Put a title here that identifies your content</a></h2>
 
->     
+    
 
-> 	<!-- Replace the text beginning with "Put.." and ending with "..content" The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->
->    
-> 		<p>Put a long description here that tells users about the content</p>
-> 	
+	<!-- Replace the text beginning with "Put.." and ending with "..content" The other text is called "HTML" coding.  If you don't know what it is, leave it ALONE. -->
+   
+		<p>Put a long description here that tells users about the content</p>
+	
 
-> 	</br>
+	</br>
 
 
-> </div>
-
+</div>`
 
 
 **3. A small picture to identify the content**
