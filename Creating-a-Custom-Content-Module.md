@@ -44,18 +44,18 @@ Index.htmlf files are the core of RACHEL organization.  An index.htmlf file tell
 
 This is what my page looks like in notepad
 
-![demo2](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo2.PNG)
+![demo2](https://raw.githubusercontent.com/rachelproject/randomfiles/master/images/demo2.PNG)
 
 Now, you must SAVE AS index.htmlf in your file folder LEARN_TO_READ (or whatever your folder is called.  you must save it as index.htmlf):
 
-![index.htmlf saving](https://raw.githubusercontent.com/rachelproject/contentshell/5c198beb7d6747821daf830d70fdf64eccff8863/demo3.PNG)
+![index.htmlf saving](https://raw.githubusercontent.com/rachelproject/randomfiles/master/images/demo3.PNG)
 
 
 **3. A small picture to identify the content**
 
 A small picture really classes up your module.  The picture should be in file format .PNG (all caps) and be titled the same name as your folder (e.g. LEARN_TO_READ.PNG).  The picture should be approximately 150 x 150 pixels small.  You can search for a picture on google images.  Add LEARN_TO_READ.PNG to the same folder.
 
-![Placing Icon in Folder](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo4.PNG)
+![Placing Icon in Folder](https://raw.githubusercontent.com/rachelproject/randomfiles/master/images/demo4.PNG)
 
 ## Load the content folder LEARN_TO_READ into your devices "Web root"
 
@@ -75,11 +75,11 @@ There are dozens of ways to get your content folder LEARN_TO_READ into the Web R
 
 I have loaded our module LEARN_TO_READ into a RACHEL Deployment.  This is now what viewers of RACHEL see:
 
-![uploaded module](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo5.PNG)
+![uploaded module](https://raw.githubusercontent.com/rachelproject/randomfiles/master/images/demo5.PNG)
 
 Clicking on the blue title, or the picture of the book, takes me to a list of the content.  This list appears differently on different hardware.  Yours may look slightly different.
 
-![demo6](https://raw.githubusercontent.com/rachelproject/contentshell/master/demo6.PNG)
+![demo6](https://raw.githubusercontent.com/rachelproject/randomfiles/master/images/demo6.PNG)
 
 ## Help
 
